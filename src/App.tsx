@@ -143,7 +143,7 @@ export default function App() {
                     De <span className="line-through">24,90 €</span> por apenas
                   </div>
                   <div className="flex items-baseline gap-1.5">
-                    <span className="text-4xl sm:text-5xl font-black text-[#165B33] font-display">7,90 €</span>
+                    <span className="text-4xl sm:text-5xl font-black text-[#165B33] font-display">7,99 €</span>
                     <span className="text-xs text-slate-500 font-medium font-sans">/ pagamento único</span>
                   </div>
                 </div>
@@ -171,10 +171,10 @@ export default function App() {
               {/* Button CTA */}
               <div className="mt-8 pt-6 border-t border-[#EFE3D3] space-y-3">
                 <a
-                  href="https://pay.cakto.com.br/5j9t3z5"
+                  href="https://pay.cakto.com.br/4firdnd_1475965"
                   onClick={(e) => {
                     e.preventDefault();
-                    handleBuyPlano('Pacote Básico', 7.90, 'https://pay.cakto.com.br/5j9t3z5');
+                    handleBuyPlano('Pacote Básico', 7.90, 'https://pay.cakto.com.br/4firdnd_1475965');
                   }}
                   className="w-full py-4.5 bg-[#1E7142] hover:bg-[#114627] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wide rounded-xl shadow-lg transition-all text-center flex items-center justify-center gap-1.5 cursor-pointer border-b-2 border-[#0B301A] font-sans"
                 >
@@ -213,7 +213,7 @@ export default function App() {
                     De <span className="line-through">59,90 €</span> por apenas
                   </div>
                   <div className="flex items-baseline gap-1.5">
-                    <span className="text-4xl sm:text-5xl font-black text-white font-display">17,90 €</span>
+                    <span className="text-4xl sm:text-5xl font-black text-white font-display">17,99 €</span>
                     <span className="text-xs text-[#FAF6EF]/70 font-medium font-sans">/ pagamento único sem taxas extra</span>
                   </div>
                 </div>
@@ -240,10 +240,10 @@ export default function App() {
               {/* Button CTA */}
               <div className="mt-8 pt-6 border-t border-white/10 space-y-3">
                 <a
-                  href="https://pay.cakto.com.br/xy7g3q8"
+                  href="https://pay.cakto.com.br/u42s4xf_1475972"
                   onClick={(e) => {
                     e.preventDefault();
-                    handleBuyPlano('Pacote Completo', 17.90, 'https://pay.cakto.com.br/xy7g3q8');
+                    handleBuyPlano('Pacote Completo', 17.90, 'https://pay.cakto.com.br/u42s4xf_1475972');
                   }}
                   className="w-full py-4.5 bg-white hover:bg-[#FAF6EF] text-[#165B33] font-extrabold text-xs sm:text-sm uppercase tracking-wide rounded-xl shadow-lg transition-all text-center flex items-center justify-center gap-1.5 cursor-pointer border-b-2 border-[#EFE3D3] font-sans"
                 >
