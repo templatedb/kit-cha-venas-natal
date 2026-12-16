@@ -174,7 +174,7 @@ export default function App() {
                   href="https://pay.cakto.com.br/4firdnd_1475965"
                   onClick={(e) => {
                     e.preventDefault();
-                    handleBuyPlano('Pacote Básico', 7.90, 'https://pay.cakto.com.br/4firdnd_1475965');
+                    handleBuyPlano('Pacote Básico', 7.99, 'https://pay.cakto.com.br/4firdnd_1475965');
                   }}
                   className="w-full py-4.5 bg-[#1E7142] hover:bg-[#114627] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wide rounded-xl shadow-lg transition-all text-center flex items-center justify-center gap-1.5 cursor-pointer border-b-2 border-[#0B301A] font-sans"
                 >
@@ -243,7 +243,7 @@ export default function App() {
                   href="https://pay.cakto.com.br/u42s4xf_1475972"
                   onClick={(e) => {
                     e.preventDefault();
-                    handleBuyPlano('Pacote Completo', 17.90, 'https://pay.cakto.com.br/u42s4xf_1475972');
+                    handleBuyPlano('Pacote Completo', 17.99, 'https://pay.cakto.com.br/u42s4xf_1475972');
                   }}
                   className="w-full py-4.5 bg-white hover:bg-[#FAF6EF] text-[#165B33] font-extrabold text-xs sm:text-sm uppercase tracking-wide rounded-xl shadow-lg transition-all text-center flex items-center justify-center gap-1.5 cursor-pointer border-b-2 border-[#EFE3D3] font-sans"
                 >
