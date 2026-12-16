@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-terracotta: #165B33;
+  --color-cta-orange: #1E7142;
+  --color-[#C76B4F]: #165B33;
+  --color-[#E08A4E]: #1E7142;
+  --color-[#FAF6EF]: #FAF6EF;
+  --color-[#EFE3D3]: #EFE3D3;
+  --color-[#8FA58A]: #8FA58A;
+  --color-[#4B342B]: #4B342B;
+  --color-[#2F2F2F]: #2F2F2F;
+  
+  --color-[#F7F3F0]: #FAF6EF;
+  --color-liturgic-purple-50: #FAF6EF; 
+  --color-liturgic-purple-100: #EFE3D3; 
+  --color-liturgic-purple-200: #EFE3D3; 
+  --color-liturgic-purple-300: #8FA58A; 
+  --color-liturgic-purple-400: #8FA58A; 
+  --color-liturgic-purple-500: #165B33; 
+  --color-liturgic-purple-600: #165B33; 
+  --color-liturgic-purple-700: #4B342B; 
+  --color-liturgic-purple-800: #4B342B; 
+  --color-liturgic-purple-900: #4B342B; 
+  --color-liturgic-purple-950: #4B342B; 
+
+  --color-gold-cream: #FAF6EF; 
+  --color-gold-soft: #1E7142; 
+  --color-gold-bright: #1E7142; 
+  --color-gold-glow: #FAF6EF;
+  --color-gold-hover: #165B33;
+  --color-gold-dark: #4B342B;
+
+  --color-sacred-red: #165B33;
+  --color-sacred-wine: #4B342B;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-sparkle: sparkle 2s ease-in-out infinite;
+}
+
+@layer utilities {
+  .gold-gradient-text {
+    background: linear-gradient(135deg, #1E7142 0%, #165B33 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .purple-gold-gradient {
+    background: linear-gradient(135deg, #165B33 0%, #4B342B 100%);
+  }
+
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(22, 91, 51, 0.2);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 30px rgba(62, 99, 141, 0.15);
+  }
+
+  /* Frosted Glass Custom Utilities */
+  .frosted-glass {
+    background-color: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 20px 40px -15px rgba(37, 63, 94, 0.06);
+  }
+
+  .frosted-glass-premium {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.45) 100%);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 25px 50px -12px rgba(37, 63, 94, 0.08);
+  }
+
+  .frosted-glass-dark {
+    background-color: rgba(16, 31, 51, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .frosted-glass-purple {
+    background: linear-gradient(135deg, rgba(62, 99, 141, 0.08) 0%, rgba(37, 63, 94, 0.04) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(135, 114, 191, 0.15);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+  background-color: #FAF6EF;
+  color: #2F2F2F;
+}
+
+/* Custom radial background styles for elegant lighting */
+.ambient-radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(22, 91, 51, 0.12) 0%, transparent 70%);
+}
+
+.gold-radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(30, 113, 66, 0.10) 0%, transparent 60%);
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E7142;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #165B33;
+}

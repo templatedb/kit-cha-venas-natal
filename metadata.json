@@ -1,0 +1,8 @@
+{
+  "name": "Kit Amigo Secreto - Chávenas de Natal (Portugal)",
+  "description": "Kit 100% digital com +400 artes prontas para chávenas de Natal e amigo secreto: descarregar, personalizar com nome ou fotografia e imprimir. Acesso imediato por e-mail. Chávena física não incluída.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
