@@ -5,7 +5,7 @@ interface HeroProps {
   onOpenCheckout: () => void;
 }
 
-const VSL_VIDEO_SRC = '/assets/aistudio/80789675d2cac6bd9b4094b610cf9cad2fd7a882435ed2bd9277d210c8d12075_80789675.mp4';
+const VSL_VIDEO_SRC = `${import.meta.env.BASE_URL}assets/criativo-kit-portugal-7dias.mp4`;
 
 export default function Hero({ onOpenCheckout }: HeroProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -131,7 +131,7 @@ export default function Hero({ onOpenCheckout }: HeroProps) {
 
               <div className="text-left font-sans text-xs sm:text-sm flex flex-col justify-center">
                 <div className="flex gap-2 items-baseline">
-                  <strong className="text-slate-800 font-black text-xl">Pacotes a partir de <span className="text-[#165B33]">7,90 €</span></strong>
+                  <strong className="text-slate-800 font-black text-xl">Pacotes a partir de <span className="text-[#165B33]">7,99 €</span></strong>
                 </div>
                 <span className="text-[#165B33] font-bold bg-emerald-50 border border-emerald-200 px-2 py-0.5 mt-1 rounded-md text-[10px] inline-block uppercase tracking-wider text-center">
                   Entrega imediata por e-mail • Pagamento seguro online
