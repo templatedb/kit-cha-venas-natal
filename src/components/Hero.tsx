@@ -5,7 +5,7 @@ interface HeroProps {
   onOpenCheckout: () => void;
 }
 
-const VSL_VIDEO_SRC = `${import.meta.env.BASE_URL}assets/criativo-kit-portugal-7dias.mp4`;
+const VSL_VIDEO_SRC = `${import.meta.env.BASE_URL}assets/criativo-kit-portugal-7dias-com-musica.mp4`;
 
 export default function Hero({ onOpenCheckout }: HeroProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
