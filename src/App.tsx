@@ -214,7 +214,7 @@ export default function App() {
                   </div>
                   <div className="flex items-baseline gap-1.5">
                     <span className="text-4xl sm:text-5xl font-black text-white font-display">17,99 €</span>
-                    <span className="text-xs text-[#FAF6EF]/70 font-medium font-sans">/ pagamento único sem taxas extra</span>
+                    <span className="text-xs text-[#FAF6EF]/70 font-medium font-sans">/ pagamento único com taxa de serviço e IVA já incluídos no total</span>
                   </div>
                 </div>
 
@@ -250,7 +250,7 @@ export default function App() {
                   <ShoppingCart className="w-4 h-4 text-[#165B33]" /> QUERO O PACOTE COMPLETO
                 </a>
                 <p className="text-[10px] text-[#FAF6EF]/60 text-center font-sans">
-                  Acesso imediato por e-mail • Pagamento seguro online sem taxas extra
+                  Acesso imediato por e-mail • Pagamento seguro online com taxa de serviço e IVA já incluídos no total
                 </p>
               </div>
             </div>
